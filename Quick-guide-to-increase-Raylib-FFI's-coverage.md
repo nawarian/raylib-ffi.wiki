@@ -11,3 +11,11 @@ You can check Raylib 3.5 C examples here: https://github.com/raysan5/raylib/tree
 * Add unit tests that guarantees parameter proxying is correct
 * Run `composer checks` to make sure your fresh code passes all tests and analysis
 * Open a pull request and mark @nawarian as your reviewer
+
+**Testing:**
+
+It is highly recommended that you run your new example file on your machine, but for different reasons this may require you to compile PHP manually (because of edge bugs solved only next release or something).
+
+If you can't compile php by yourself, that's still ok but mind that communication on Pull Requests will last longer.
+
+There is a [docker-compose.yml](https://github.com/nawarian/raylib-ffi/blob/main/docker-compose.yml) defining useful services for your testing. You won't be able to run any windows with it, but at least unit tests will run through.
