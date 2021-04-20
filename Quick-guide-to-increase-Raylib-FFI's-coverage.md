@@ -19,3 +19,13 @@ It is highly recommended that you run your new example file on your machine, but
 If you can't compile php by yourself, that's still ok but mind that communication on Pull Requests will last longer.
 
 There is a [docker-compose.yml](https://github.com/nawarian/raylib-ffi/blob/main/docker-compose.yml) defining useful services for your testing. You won't be able to run any windows with it, but at least unit tests will run through.
+
+Here's how you can test with different PHP versions using docker-compose:
+
+```
+$ docker-compose run php-7.4 composer.phar checks
+$ docker-compose run php-8.0 composer.phar checks
+$ docker-compose run php-8.1 composer.phar checks
+```
+
+(The above snippet considers you've downloaded `composer.phar` to your raylib's root dir).
