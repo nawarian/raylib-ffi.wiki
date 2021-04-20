@@ -1,1 +1,1 @@
-Welcome to the raylib-ffi wiki!
+* [Quick guide to increase Raylib FFI's coverage](https://github.com/nawarian/raylib-ffi/wiki/Quick-guide-to-increase-Raylib-FFI's-coverage)
