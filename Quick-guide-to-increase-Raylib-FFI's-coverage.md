@@ -2,7 +2,7 @@ The quickest thing you can do to increase Raylib FFI's coverage is to simply por
 
 You can check Raylib 3.5 C examples here: https://github.com/raysan5/raylib/tree/3.5.0/examples/.
 
-**Port checklist:**
+# Port checklist
 
 * Create a `.php` with same basename and path structure as Raylib's (e.g. `examples/core/core_2d_camera.c` becomes `examples/core/core_2d_camera.php`
 * Translate all C calls to PHP calls
@@ -12,7 +12,7 @@ You can check Raylib 3.5 C examples here: https://github.com/raysan5/raylib/tree
 * Run `composer checks` to make sure your fresh code passes all tests and analysis
 * Open a pull request and mark @nawarian as your reviewer
 
-**Testing:**
+# Testing
 
 It is highly recommended that you run your new example file on your machine, but for different reasons this may require you to compile PHP manually (because of edge bugs solved only next release or something).
 
