@@ -10,7 +10,7 @@ You can check Raylib 3.5 C examples here: https://github.com/raysan5/raylib/tree
 * Update `README.md`, section `FFI Proxy`, to tick off all new functions you've added
 * Add unit tests that guarantees parameter proxying is correct
 * Run `composer checks` to make sure your fresh code passes all tests and analysis
-* Open a pull request and mark @nawarian as your reviewer
+* Open a pull request and mark [@nawarian](https://github.com/nawarian) as your reviewer
 
 # Testing
 
