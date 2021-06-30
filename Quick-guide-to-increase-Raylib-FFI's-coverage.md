@@ -1,6 +1,6 @@
-The quickest thing you can do to increase Raylib FFI's coverage is to simply port a new example from Raylib 3.5 to PHP.
+The quickest thing you can do to increase Raylib FFI's coverage is to simply port a new example from Raylib 3.7 to PHP.
 
-You can check Raylib 3.5 C examples here: https://github.com/raysan5/raylib/tree/3.5.0/examples/.
+You can check Raylib 3.7 C examples here: https://github.com/raysan5/raylib/tree/3.7.0/examples/.
 
 # Port checklist
 
